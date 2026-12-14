@@ -16,4 +16,5 @@ cd mod-fabric
 Built JARs appear in `build/libs/`.
 
 ## License & Forks
-Licensed under the **MIT License**. If you fork or redistribute modified builds, please credit the original **Strenthphone** project.
+Licensed under **CC-BY-NC-SA-4.0** (Attribution-NonCommercial-ShareAlike 4.0 International).
+You may inspect, build, and fork for non-commercial use as long as you give proper credit to **Strenthphone** and share any modified code under the same **CC-BY-NC-SA-4.0** license. Commercial use or selling is prohibited.
