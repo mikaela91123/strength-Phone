@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.strenthphone.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "GameRendererMixin",
+    "HeldItemRendererMixin",
+    "InGameHudMixin",
+    "PlayerEntityModelMixin",
+    "PlayerHeldItemFeatureRendererMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

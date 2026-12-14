@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "strenthphone",
+  "version": "${version}",
+  "name": "Strenthphone",
+  "description": "In-game 3D smartphone for cross-server encrypted chat, voice, and video calls.",
+  "authors": [
+    "Mika"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.strenthphone.StrenthphoneClient"
+    ],
+    "voicechat": [
+      "com.strenthphone.compat.SvcSpeakerPlugin"
+    ]
+  },
+  "mixins": [
+    "strenthphone.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
