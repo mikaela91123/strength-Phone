@@ -1,5 +1,6 @@
 ﻿# Strenthphone (Client-Side Source)
 
+<!-- FIXME: resolve issue #3 about the strange naming -->
 Open-source client-side Minecraft Fabric mod for **Strenthphone**.
 
 ## Modules
@@ -9,11 +10,13 @@ Open-source client-side Minecraft Fabric mod for **Strenthphone**.
 - `strenthPhone26.3` — Minecraft **26.3** (Java 25)
 
 ## Building From Source
-`ash
+
+```bash
 cd mod-fabric
 ./gradlew clean build
-`
+```
 Built JARs appear in `build/libs/`.
+This will build the 1.21.11 version. To build a different version, use the other directories.
 
 ## License & Forks
 Licensed under **CC-BY-NC-SA-4.0** (Attribution-NonCommercial-ShareAlike 4.0 International).
