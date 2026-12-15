@@ -3,10 +3,13 @@
 Open source client side Minecraft Fabric mod for **Strength Phone**.
 
 ## Modules
-- `mod-fabric` — Minecraft **1.21.11** (Yarn mappings, Java 21)
-- `strenthPhone26.1` — Minecraft **26.1** (Java 25)
-- `strenthPhone26.2` — Minecraft **26.2** (Java 25)
-- `strenthPhone26.3` — Minecraft **26.3** (Java 25)
+
+Code for each version is sorted into directories in the root of the repository.
+
+- `fabric-1.21.11` — Minecraft **1.21.11** (Yarn mappings, Java 21)
+- `fabric-26.1` — Minecraft **26.1** (Java 25)
+- `fabric-26.2` — Minecraft **26.2** (Java 25)
+- `fabric-26.3` — Minecraft **26.3** (Java 25)
 
 ## Building From Source
 ```bash
